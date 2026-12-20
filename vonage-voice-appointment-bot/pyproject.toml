@@ -5,7 +5,7 @@ description = "Vonage Voice API appointment booking agent using Pipecat + OpenAI
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-  "pipecat-ai[openai,websocket,silero,runner]>=0.0.99",
+  "pipecat-ai[openai,websocket,silero,runner]>=1.6.0",
   "python-dotenv",
   "uvicorn[standard]",
 ]
