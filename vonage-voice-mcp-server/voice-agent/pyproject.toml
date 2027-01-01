@@ -8,7 +8,7 @@ dependencies = [
   "pipecat-ai[openai,websocket,silero,runner]>=0.0.99",
   "python-dotenv",
   "uvicorn[standard]",
-  "httpx>=0.27.0",
+  "httpx>=0.29.0",
   "fastapi",
   "loguru",
 ]
